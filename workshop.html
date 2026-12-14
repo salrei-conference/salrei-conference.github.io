@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Junior scholar workshop – Sal Rei 2027</title>
+<meta name="description" content="Junior scholar workshop, Sal Rei, Cape Verde, 15–16 February 2027: modules and schedule.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="wrap"><a class="t" href="index.html">Sal Rei 2027</a><span class="m">Innovative Economic History Conference &amp; Junior Scholar Workshop · 12–16 February 2027</span><nav><a href="index.html">Home</a><a href="programme.html">Programme</a><a href="workshop.html" aria-current="page">Junior scholar workshop</a><a href="travel.html">Travel guide</a><a href="about.html">Host &amp; contact</a></nav></div></header>
+<main class="wrap">
+<h1 class="pg">Junior scholar workshop</h1>
+<section>
+<p>The workshop combines short input sessions with open discussion. Speakers for each module will be announced.</p>
+<div id="wk"></div>
+</section>
+</main>
+<footer><div class="wrap">Chair of Economic History, University of Tübingen · Contact: <a href="mailto:joerg.baten@uni-tuebingen.de">joerg.baten@uni-tuebingen.de</a><br>Cover photo: <a href="https://commons.wikimedia.org/wiki/File:Ilh%C3%A9u_de_Sal_Rei_DSC07617_Boa_Vista.jpg">Ilhéu de Sal Rei</a> by Christian Pirkl, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</div></footer>
+<script>
+{
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const wk=[['Monday 15 February',[['09:00–10:00','Artificial intelligence tools for economic historians: what helps and what does not'],['10:00–11:00','Econometric issues in current economic history: staggered difference-in-differences and spatial autocorrelation'],['11:00–11:15','Coffee break'],['11:15–12:15','Economic history in the public discussion: which topics attract broad media interest?'],['12:15–13:15','Lunch'],['13:15–14:30','Presentations of preliminary work and feedback (I)']]],
+['Tuesday 16 February',[['09:00–10:00','How to publish in economic history and general economics journals'],['10:00–11:00','The job market for economic historians at different career stages'],['11:00–11:15','Coffee break'],['11:15–12:00','Communication at conferences between scholars of different career levels'],['12:00–13:00','Lunch'],['13:00–14:30','Presentations of preliminary work and feedback (II); closing']]]];
+const brk=/^(Coffee break|Lunch)$/;
+document.getElementById('wk').innerHTML=wk.map(([d,r])=>`<h3>${d}</h3><table class="stack"><thead><tr><th>Time</th><th>Module</th></tr></thead><tbody>${r.map(([t,m])=>`<tr${brk.test(m)?' class="b"':''}><td class="t">${t}</td><td>${esc(m)}</td></tr>`).join('')}</tbody></table>`).join('');
+}
+</script>
+</body>
+</html>

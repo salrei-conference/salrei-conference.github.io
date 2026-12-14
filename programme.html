@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Programme – Sal Rei 2027</title>
+<meta name="description" content="Preliminary programme of the Innovative Economic History Conference, Sal Rei, Cape Verde, 12–14 February 2027.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="wrap"><a class="t" href="index.html">Sal Rei 2027</a><span class="m">Innovative Economic History Conference &amp; Junior Scholar Workshop · 12–16 February 2027</span><nav><a href="index.html">Home</a><a href="programme.html" aria-current="page">Programme</a><a href="workshop.html">Junior scholar workshop</a><a href="travel.html">Travel guide</a><a href="about.html">Host &amp; contact</a></nav></div></header>
+<main class="wrap">
+<h1 class="pg">Conference programme</h1>
+<section>
+<p>Preliminary programme, version of 2 November 2026, subject to change. Presenters, please check your session.</p>
+<div id="days"></div>
+</section>
+</main>
+<footer><div class="wrap">Chair of Economic History, University of Tübingen · Contact: <a href="mailto:joerg.baten@uni-tuebingen.de">joerg.baten@uni-tuebingen.de</a><br>Cover photo: <a href="https://commons.wikimedia.org/wiki/File:Ilh%C3%A9u_de_Sal_Rei_DSC07617_Boa_Vista.jpg">Ilhéu de Sal Rei</a> by Christian Pirkl, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</div></footer>
+<script>
+{
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const days=[
+['Friday 12 February',[
+['09:00–09:15','Welcome',[['Joerg Baten (University of Tübingen)','']]],
+['09:15–10:45','Session 1: Technology, transport and the diffusion of ideas',[
+['Paola Marrero (University of Las Palmas de Gran Canaria)','Technological Change and Maritime Connectivity in Island Economies: From Steam to Containerization in the Canary Islands, Madeira, and Cape Verde (1870–1914; 1977–2019)'],
+['Nayeli Salgado (Tecnológico de Monterrey) and Markus Lampe','Imported Tractors, Farm Scale, and Draft Animal Persistence in Mexico, 1950–1970'],
+['Caterina Chiopris (Columbia University)','The Diffusion of Ideas and the Birth of Modern Knowledge']]],
+['10:45–11:15','Coffee break'],
+['11:15–13:15','Session 2: Africa and the Americas: institutions, legacies and shocks',[
+['Jon Denton-Schneider (Clark University) and Teevrat Garg','Crimes Against Nature: The Colonial Roots of Homophobia in Sub-Saharan Africa'],
+['Julio S. Solís Arce (Harvard University)','A Culture of Consensus: Collective Choice under Alternative Political Institutions in Botswana'],
+['Warren Anderson (University of Michigan-Dearborn)','Native American Heights and Mining'],
+['Eric Strobl (University of Bern) and Fabio Gatti','Planting Christendom: Denominational Competition in Colonial Jamaica (1828–1920)']]],
+['13:15–14:30','Lunch']]],
+['Saturday 13 February',[
+['09:00–11:00','Session 3: Wealth, inequality and mobility in the long run',[
+['Francesco Azzoni (Bocconi University)','Inequality in the Early Middle Ages: Distribution of Wealth and Societal Changes in Lombard Northern Italy'],
+['Jacob Weisdorf and Carla Salvo (Sapienza University of Rome)','Holy Growth: Two Millennia of Regional Inequality in Italy Inferred from Church Construction'],
+['Daniele Myallonnier (Bocconi University)','Wealth Inequality and Intergenerational Mobility in a Large European City: Milan, 1751–1876'],
+['Manon Stephan (University of Tübingen)','Where the Grass Is Greener: Agricultural Specialization and Gender Equality in Eurasia during the Last 7,000 Years']]],
+['11:00–11:30','Coffee break'],
+['11:30–13:00','Session 4: Migration, colonisation and the Mediterranean',[
+['Francesca Fauri (University of Bologna)','How Italy Is Addressing the “African Invasion” and Lessons from the Past: The Case of Tunisia'],
+['Donatella Strangio (Sapienza University of Rome)','Governing Mobility: Migration Governance, Labour Mobilisation and Demographic Colonisation in Fascist Italy, 1926–1940'],
+['Melissa Erdogan (University of Tübingen)','Long-Run Economic Development and Ancient Migration Routes in Eurasia, 8000 BCE–1500 CE: New Evidence from aDNA Data']]],
+['13:00–14:00','Lunch'],
+['14:00–16:00','Session 5: Demography and human capital',[
+['Enriqueta Camps (Universitat Pompeu Fabra)','Connections between the Demographic Transition and Economic Growth: Methodological Notes from the Catalan Case (1900–2020)'],
+['Cihang Wan (University of Manchester)','Temporary Expertise, Persistent Human Capital: Evidence from Plague Outbreaks in China'],
+['Joerg Baten (University of Tübingen) and Luyuan Guan','Real Wage and Human Stature: A Global Perspective (500 BCE–1900 CE)'],
+['Jiaxuan Han (University of Tübingen)','Studying the Quality of Textile and Jewellery Production in the Very Long Run']]]]],
+['Sunday 14 February',[
+['09:00–10:30','Session 6: New sources, AI and digital methods',[
+['Erik Ahlborn (University of Zurich)','Towards Linked Lives: Social Mobility in Swiss City Directories, 1877–1954'],
+['Paul Götz (University of Zurich)','Culinary Cartographies: A Public Atlas of European Culinary Print, 1500–1900'],
+['Flavian Minel (Université de Perpignan Via Domitia)','Beyond Royal Edicts: Relational Database and Provincial Industrial Policy in Languedoc (1682–1787)']]],
+['10:30–11:00','Coffee break'],
+['11:00–12:00','Session 7',[['Michelangelo Vasta (University of Siena)','Title TBA']]],
+['12:00–12:15','Closing remarks',[['Joerg Baten','']]]]]];
+const row=([t,s,ps])=>ps?`<tr><td class="t">${t}</td><td><span class="s">${esc(s)}</span>${ps.map(([w,ti])=>`<p>${esc(w)}${ti?`: <i>${esc(ti)}</i>`:''}</p>`).join('')}</td></tr>`:`<tr class="b"><td class="t">${t}</td><td>${esc(s)}</td></tr>`;
+document.getElementById('days').innerHTML=days.map(([d,r])=>`<h3>${d}</h3><table class="stack"><thead><tr><th>Time</th><th>Session and papers</th></tr></thead><tbody>${r.map(row).join('')}</tbody></table>`).join('');
+}
+</script>
+</body>
+</html>
